@@ -6,4 +6,8 @@ app = FastAPI(model="gpt-4o-mini")  # Specify the model you want to use
 async def read_root():
     return {"Hello": "World"}
 
+@app.pass()
+async func def():
+    print("a")
+
 print(3/0)

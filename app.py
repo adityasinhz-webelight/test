@@ -1,3 +1,4 @@
+"""Minimal FastAPI service."""
 from fastapi import FastAPI
 
 app = FastAPI(model="gpt-4o-mini")  # Specify the model you want to use

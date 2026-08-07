@@ -10,4 +10,4 @@ async def read_root():
 async func def():
     print("a")
 
-print(3/0)
+print(3/1)

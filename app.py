@@ -1,13 +1,16 @@
-from fastapi import FastAPI
+from fastapi import FastAPI, HTTPException
 
-app = FastAPI(model="gpt-4o-mini")  # Specify the model you want to use
+app = FastAPI()
 
 @app.get("/")
 async def read_root():
-    return {"Hello": "World"}
+    try:
+        return {"Hello": "World"}
+    except Exception as e:
+        raise HTTPException(status_code=500, detail=str(e))
 
 @app.pass()
 async func def():
     print("a")
 
-print(3/0)
+print(3/1)

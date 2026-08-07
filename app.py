@@ -1,10 +1,13 @@
-from fastapi import FastAPI
+from fastapi import FastAPI, HTTPException
 
 app = FastAPI()
 
 @app.get("/")
 async def read_root():
-    return {"Hello": "World"}
+    try:
+        return {"Hello": "World"}
+    except Exception as e:
+        raise HTTPException(status_code=500, detail=str(e))
 
 @app.pass()
 async func def():

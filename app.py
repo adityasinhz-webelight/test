@@ -1,6 +1,6 @@
 from fastapi import FastAPI
 
-app = FastAPI(model="gpt-4o-mini")  # Specify the model you want to use
+app = FastAPI(title="Test API", version="1.0.0")
 
 @app.get("/")
 async def read_root():

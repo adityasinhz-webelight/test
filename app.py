@@ -10,4 +10,4 @@ async def read_root():
 async func def():
     print("a")
 
-print(3/0)
+# Module-level side effect removed (was: print(3/0))
